@@ -1,0 +1,1 @@
+import{ft as e,mt as t,w as n}from"./react-BSf8gDzF.js";var r=t(e(),1);function i(e){let[t,i]=(0,r.useState)(null);return(0,r.useEffect)(()=>{if(!e)return;let t=!0;return n(e).then(n=>{t&&i({id:e,url:n})}),()=>{t=!1}},[e]),e&&t?.id===e?t.url:null}export{i as t};
